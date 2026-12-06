@@ -1,0 +1,8 @@
+[
+    {
+        "property": "mod.chevronnav.gap",
+        "label": "Gap between navigation buttons (e.g. 2px)",
+        "type": "string",
+        "defaultValue": "2px"
+    }
+]

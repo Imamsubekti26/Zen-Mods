@@ -1,0 +1,28 @@
+/* Chevron Nav Buttons
+ * Back/forward memakai chevron tipis "<" ">" (ikon bawaan Zen) dan jarak antar
+ * tombol navigasi bisa diatur lewat preferences (--mod-chevronnav-gap).
+ */
+
+/* Tombol navigasi rapat, ukuran seragam */
+#back-button,
+#forward-button,
+#reload-button,
+#stop-button {
+  margin-inline: 0 !important;
+}
+
+/* Gap antar tombol back / forward / reload */
+#nav-bar #back-button,
+#nav-bar #forward-button,
+#nav-bar #stop-reload-button {
+  margin-inline: var(--mod-chevronnav-gap, 2px) !important;
+}
+
+/* Ikon chevron tipis; hover/active/disabled tetap ditangani Zen */
+#back-button {
+  list-style-image: url("chrome://browser/skin/zen-icons/arrow-left.svg") !important;
+}
+
+#forward-button {
+  list-style-image: url("chrome://browser/skin/zen-icons/arrow-right.svg") !important;
+}

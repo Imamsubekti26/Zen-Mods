@@ -1,0 +1,58 @@
+/* Clean Address Bar
+ * Top toolbar layout: back/forward/reload + a left-aligned address bar that fills
+ * the remaining space, without the pill background and without the copy URL
+ * button. Rules for the layout are scoped away from the single-toolbar (sidebar)
+ * layout so Zen keeps its own width there.
+ *
+ * Preferences:
+ *   --mod-cleanurlbar-gap-start   gap between reload and address bar
+ *   --mod-cleanurlbar-gap-end     gap between address bar and extensions
+ *   mod.cleanurlbar.keep-pill         (checkbox) keep the address bar background
+ *   mod.cleanurlbar.show-copy-button  (checkbox) keep Zen's copy URL button
+ */
+
+#urlbar {
+  top: 0px !important;
+}
+
+/* Remove the spacers that push the address bar to the center */
+:root:not([zen-single-toolbar="true"]) #nav-bar #customizableui-special-spring1,
+:root:not([zen-single-toolbar="true"]) #nav-bar #customizableui-special-spring2,
+:root:not([zen-single-toolbar="true"]) #nav-bar #vertical-spacer {
+  display: none !important;
+}
+
+/* Address bar fills all remaining space */
+:root:not([zen-single-toolbar="true"]) #nav-bar #urlbar-container {
+  flex: 1 1 auto !important;
+  width: auto !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin-inline-start: var(--mod-cleanurlbar-gap-start, 24px) !important;
+  margin-inline-end: var(--mod-cleanurlbar-gap-end, 32px) !important;
+}
+
+/* Only when closed: when open, Zen sets the floating width itself
+   (--zen-urlbar-width), so the suggestions panel keeps its normal position. */
+:root:not([zen-single-toolbar="true"]) #nav-bar #urlbar:not([open]):not([zen-floating-urlbar="true"]) {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+/* No pill background while idle (it comes back on hover and focus) */
+@media not (-moz-bool-pref: "mod.cleanurlbar.keep-pill") {
+  :root:not([zen-single-toolbar="true"]) #nav-bar #urlbar:not([focused]):not([open]):not(:hover) > .urlbar-background {
+    background: transparent !important;
+    background-color: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    outline: none !important;
+  }
+}
+
+/* Hide the copy URL button inside the address bar (Ctrl+Shift+C still works) */
+@media not (-moz-bool-pref: "mod.cleanurlbar.show-copy-button") {
+  #zen-copy-url-button {
+    display: none !important;
+  }
+}

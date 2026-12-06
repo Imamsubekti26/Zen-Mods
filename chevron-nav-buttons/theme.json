@@ -1,0 +1,15 @@
+{
+    "id": "7d906dd4-3e2a-4abb-9c9c-2fae74334d30",
+    "name": "Chevron Nav Buttons",
+    "description": "Thin chevron back/forward icons with adjustable spacing between navigation buttons.",
+    "homepage": "https://github.com/Imamsubekti26/zen_mods/tree/main/chevron-nav-buttons",
+    "style": "https://raw.githubusercontent.com/Imamsubekti26/zen_mods/main/chevron-nav-buttons/chrome.css",
+    "readme": "https://raw.githubusercontent.com/Imamsubekti26/zen_mods/main/chevron-nav-buttons/readme.md",
+    "image": "https://raw.githubusercontent.com/Imamsubekti26/zen_mods/main/chevron-nav-buttons/image.png",
+    "author": "Imamsubekti26",
+    "version": "1.0.0",
+    "tags": [],
+    "createdAt": "2026-11-25",
+    "updatedAt": "2026-11-25",
+    "preferences": "https://raw.githubusercontent.com/Imamsubekti26/zen_mods/main/chevron-nav-buttons/preferences.json"
+}

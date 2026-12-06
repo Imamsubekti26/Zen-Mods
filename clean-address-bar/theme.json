@@ -1,0 +1,15 @@
+{
+    "id": "d31361e3-d083-4dbc-9d67-27e8264e0821",
+    "name": "Clean Address Bar",
+    "description": "Minimal full-width address bar with adjustable gaps and no copy URL button.",
+    "homepage": "https://github.com/Imamsubekti26/zen_mods/tree/main/clean-address-bar",
+    "style": "https://raw.githubusercontent.com/Imamsubekti26/zen_mods/main/clean-address-bar/chrome.css",
+    "readme": "https://raw.githubusercontent.com/Imamsubekti26/zen_mods/main/clean-address-bar/readme.md",
+    "image": "https://raw.githubusercontent.com/Imamsubekti26/zen_mods/main/clean-address-bar/image.png",
+    "author": "Imamsubekti26",
+    "version": "1.0.0",
+    "tags": [],
+    "createdAt": "2026-11-25",
+    "updatedAt": "2026-11-25",
+    "preferences": "https://raw.githubusercontent.com/Imamsubekti26/zen_mods/main/clean-address-bar/preferences.json"
+}

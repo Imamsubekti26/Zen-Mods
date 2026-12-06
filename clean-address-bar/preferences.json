@@ -1,0 +1,26 @@
+[
+    {
+        "property": "mod.cleanurlbar.gap-start",
+        "label": "Gap between reload button and address bar (e.g. 24px)",
+        "type": "string",
+        "defaultValue": "24px"
+    },
+    {
+        "property": "mod.cleanurlbar.gap-end",
+        "label": "Gap between address bar and extensions (e.g. 32px)",
+        "type": "string",
+        "defaultValue": "32px"
+    },
+    {
+        "property": "mod.cleanurlbar.keep-pill",
+        "label": "Keep the address bar background while idle",
+        "type": "checkbox",
+        "defaultValue": false
+    },
+    {
+        "property": "mod.cleanurlbar.show-copy-button",
+        "label": "Show the copy URL button",
+        "type": "checkbox",
+        "defaultValue": false
+    }
+]
